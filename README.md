@@ -6,6 +6,12 @@ LuzTube v2 continúa el proyecto original. Los paquetes de esta publicación usa
 
 [Descargar LuzTube v2](https://github.com/galopiepoli/LuzTube-v2/releases/latest)
 
+## Filosofía del proyecto
+
+LuzTube parte de una idea sencilla. Las madres, los padres y quienes cuidan a los chicos deciden qué contenido pueden ver. La familia elige los canales y videos permitidos y define sus propios filtros y límites. YouTube aporta el catálogo y el reproductor. El feed de LuzTube se arma con la selección de la familia, sin depender de las recomendaciones de YouTube.
+
+La personalización también hace que usar la app sea más divertido. Podés elegir cómo se organiza el feed y cambiar temas, colores, fondos y tipografías. Así, los chicos pueden darle su estilo a la app mientras los adultos administran las reglas de contenido desde un panel protegido.
+
 ## Abrir e instalar
 
 | Plataforma | Archivo | Cómo abrirlo |
