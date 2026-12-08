@@ -1,0 +1,11 @@
+data.json
+*.pyc
+__pycache__/
+.DS_Store
+
+node_modules/
+dist/
+release/
+.gradle/
+android/**/build/
+local.properties
